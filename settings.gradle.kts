@@ -16,3 +16,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "mobile-code"
 include(":app")
+include(":llama-android")
+project(":llama-android").projectDir = file("native/llama.android")
