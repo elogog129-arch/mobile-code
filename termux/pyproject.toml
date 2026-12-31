@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mobile-code-cli"
+version = "0.1.0"
+description = "Project-aware coding agent for Termux with local llama.cpp support"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mobile-code-cli = "mobile_code_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mobile_code_cli*"]
